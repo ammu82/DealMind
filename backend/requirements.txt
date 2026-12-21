@@ -6,3 +6,4 @@ groq
 pydantic
 python-multipart
 psycopg2-binary
+psycopg[binary]
