@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://dealmind-backend-eqca.onrender.com";
 
 function App() {
   const [page, setPage] = useState("Dashboard");
